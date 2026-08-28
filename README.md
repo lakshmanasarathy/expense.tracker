@@ -1,4 +1,5 @@
-Expense.Traker
+****Expense.Traker**************
+
 A simple, full-stack expense tracking application with a Java backend and a modern JavaScript + HTML/CSS frontend. Track income and expenses, categorize transactions, and view summaries to better understand spending habits.
 
 Table of Contents
